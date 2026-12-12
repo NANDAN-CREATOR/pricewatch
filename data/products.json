@@ -170,42 +170,77 @@
   "category": "general",
   "gender": "men",
   "searches": 1,
-  "last_seen": "2026-12-11T19:44:35+00:00",
+  "last_seen": "2026-12-12T18:26:20+00:00",
   "stores": [
    {
-    "store": "Fine Finish tailoring & clothing",
-    "price": 16000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:7218856777805245360,imageDocid:3196633247566944943,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Dress To Shine",
+    "price": 17900.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:17257128904893628067,imageDocid:10952820769537428508,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Bonsoir",
-    "price": 17995.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:2505722459314465024,gpcid:10215481236725580573,headlineOfferDocid:13221124106380766936,imageDocid:18305306861888641672,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "KALKI",
-    "price": 25800.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:17788939912181952392,gpcid:17850033844138573941,headlineOfferDocid:4176030092187959584,imageDocid:7808366570228568377,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Aza Fashions",
-    "price": 27990.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:12158602244528584466,gpcid:7011422599279747467,headlineOfferDocid:11002448129959642437,imageDocid:5351456656678575264,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Clodor",
-    "price": 28000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:14622540005050083419,imageDocid:1610436569572989189,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Brahaan by Narains",
-    "price": 32500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14792761004899693172,gpcid:2508329192756817161,headlineOfferDocid:14650931504368352153,imageDocid:2379445147369056940,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Kanishk Mahajan Designs",
+    "price": 18500.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:17644274825053471488,imageDocid:6760479484195939738,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    },
    {
     "store": "Zoop Men",
+    "price": 26990.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:4910216592072043302,gpcid:13672786747621093778,headlineOfferDocid:8865987483634653970,imageDocid:6786693358478316198,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Curato",
+    "price": 27900.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:15646339668357943360,imageDocid:17804145937434683106,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "KALKI",
+    "price": 28000.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:4271301941625433826,gpcid:15078774140381201953,headlineOfferDocid:13017232576257661536,imageDocid:15457042001398131807,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Agashe Multi Designer Store",
+    "price": 29999.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:10592044078757315748,imageDocid:4196379754648764415,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Bhasin Brothers",
+    "price": 31895.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:17619526033476866197,imageDocid:17473972084834233389,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "laberde.com",
+    "price": 35943.34,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14183986108474439133,gpcid:15830274139038636920,headlineOfferDocid:379382159270684795,imageDocid:10265079169267784183,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Viossi",
+    "price": 36867.33,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14933229723240267663,gpcid:3840495500769468854,headlineOfferDocid:9499379166605976811,imageDocid:11738128576323295375,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Auraya Fashion",
+    "price": 38700.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:6874826823526921978,imageDocid:2985204800588478247,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Suitharbor",
+    "price": 38843.52,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:13262529141187057117,imageDocid:16624108542009017359,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "groom2b.in",
     "price": 39990.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:9924839185918297101,gpcid:6879472898033113265,headlineOfferDocid:6805684750916412834,imageDocid:11491903862579808834,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:12322044382963759636,imageDocid:4141310265911246430,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Hockerty",
+    "price": 43335.28,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:4925276441185563271,gpcid:12290185067694461746,headlineOfferDocid:11557281509409535203,imageDocid:16727500978202783989,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Ankit V Kapoor",
+    "price": 54552.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:2906477697357802606,imageDocid:7850611909870986930,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    }
   ],
   "tracked": true,
