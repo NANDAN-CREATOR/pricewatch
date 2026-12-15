@@ -170,72 +170,72 @@
   "category": "general",
   "gender": "men",
   "searches": 1,
-  "last_seen": "2026-12-14T19:29:54+00:00",
+  "last_seen": "2026-12-15T23:20:12+00:00",
   "stores": [
    {
-    "store": "Zoop Men",
-    "price": 20990.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:97476271903568946,gpcid:5583625937744867102,headlineOfferDocid:13468405827969886079,imageDocid:3462799428309736454,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "KALKI",
+    "price": 17500.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:7419154210311223330,gpcid:15459512484110784305,headlineOfferDocid:7799779802543251647,imageDocid:12190772635887154316,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Bonsoir",
+    "price": 17995.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:2505722459314465024,gpcid:10215481236725580573,headlineOfferDocid:11432119087347588351,imageDocid:18305306861888641672,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Twamev",
+    "price": 19999.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:17962334539551943006,gpcid:1958166587795938462,headlineOfferDocid:1451479796689149356,imageDocid:11098257717522302131,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "French Crown Global",
+    "price": 20216.06,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:5115554039352919243,gpcid:842383670068352019,headlineOfferDocid:200121150111626948,imageDocid:17711756148395046530,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
+   {
+    "store": "Blutailor",
+    "price": 20447.89,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:10362976640647461110,gpcid:15065035768182071116,headlineOfferDocid:3086373249822583265,imageDocid:13194739969121010004,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
     "store": "Dimple Collection",
     "price": 24395.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:3307812268432800299,gpcid:7116343334914692498,headlineOfferDocid:3094063562341462479,imageDocid:3357804275863793802,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:5580567213092671219,gpcid:7116343334914692498,headlineOfferDocid:7645111998922090258,imageDocid:3357804275863793802,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Kanwar Saa",
-    "price": 24750.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:13238911849662525822,imageDocid:959075789999973742,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Zoba Homme",
+    "price": 26500.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:8128099293643609158,imageDocid:12177279890515453946,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Viossi",
-    "price": 36762.81,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:18339088471355445442,gpcid:3417888560782733711,headlineOfferDocid:885857143955621759,imageDocid:6014781863888629792,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Zoop Men",
+    "price": 26990.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:10795919215204023570,gpcid:15516389708158092187,headlineOfferDocid:16642060194752288959,imageDocid:16316901605628891749,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Curato",
-    "price": 38000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:12463486767816015625,imageDocid:9505071659357513063,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Dresswala NX",
+    "price": 28050.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:7864285110639064818,gpcid:12693919206654098657,headlineOfferDocid:442205357433242772,imageDocid:17767714709487700858,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Auraya Fashion",
-    "price": 38700.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:14402405853235396036,imageDocid:2985204800588478247,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Komal Kothari",
+    "price": 28900.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:3017323745033877244,gpcid:6694954564124696830,headlineOfferDocid:18024843848430835389,imageDocid:5592512556617625673,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "groom2b.in",
-    "price": 39990.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:12322044382963759636,imageDocid:4141310265911246430,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Arvindbhai Khatri Sons",
+    "price": 28995.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:11157762520479959869,gpcid:10648643484608916160,headlineOfferDocid:694609723846950471,imageDocid:10040705349682368237,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Talking Threads",
-    "price": 43500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:6490329024100279520,gpcid:12970493265210527501,headlineOfferDocid:14293964822258262873,imageDocid:804633602693131441,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Brahaan by Narains",
+    "price": 32500.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14792761004899693172,gpcid:2508329192756817161,headlineOfferDocid:14650931504368352153,imageDocid:2379445147369056940,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Pernia's Pop Up Shop",
-    "price": 46200.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:7874749040737283736,imageDocid:1494859406917532233,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Hockerty",
-    "price": 51504.79,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:11496143432680001295,gpcid:108847360000402782,headlineOfferDocid:11107742334627815393,imageDocid:6665129671369160473,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Ankit V Kapoor",
-    "price": 51912.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:13986794832510350370,imageDocid:12815743444055416749,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Aza Fashions",
-    "price": 72000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:3797069375631335445,imageDocid:14468934785016126980,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Ogaan",
-    "price": 73000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:13284572583759773263,imageDocid:4452069542880561959,pvo:3,pvt:a&gl=in&hl=en&udm=28"
+    "store": "Bhavya Bhasin",
+    "price": 45700.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14057989087525743818,gpcid:6776089457019044748,headlineOfferDocid:6917536527521836778,imageDocid:15422915792243613735,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    }
   ],
   "tracked": true,
