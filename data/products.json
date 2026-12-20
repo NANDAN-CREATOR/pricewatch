@@ -170,52 +170,37 @@
   "category": "general",
   "gender": "men",
   "searches": 1,
-  "last_seen": "2026-12-19T09:21:01+00:00",
+  "last_seen": "2026-12-20T09:29:33+00:00",
   "stores": [
+   {
+    "store": "French Crown",
+    "price": 13632.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:16875925498785247893,gpcid:885242452749979148,headlineOfferDocid:1956094986750387774,imageDocid:11056399417065061951,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+   },
    {
     "store": "KALKI",
     "price": 17500.0,
     "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:7419154210311223330,gpcid:15459512484110784305,headlineOfferDocid:7799779802543251647,imageDocid:12190772635887154316,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "amazon.in",
-    "price": 18209.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:6298663357175761647,gpcid:2433208779055489372,headlineOfferDocid:2262643533882223777,imageDocid:17275410224167816499,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "myperfectfit.in",
-    "price": 19500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:8501492174987816460,imageDocid:331728641315916426,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
     "store": "Zoop Men",
-    "price": 20990.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:11848482541625467984,gpcid:15137629831351610993,headlineOfferDocid:11569433869974687666,imageDocid:4442104606289476499,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "price": 26990.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:10795919215204023570,gpcid:15516389708158092187,headlineOfferDocid:16642060194752288959,imageDocid:16316901605628891749,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Dimple Collection",
-    "price": 32295.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:2071501021638266784,gpcid:5279147842870358223,headlineOfferDocid:10240629405250640013,imageDocid:3513093071409738387,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Aditya Bhardwaj",
+    "price": 28000.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:2215573832305106886,gpcid:9001457773452535035,headlineOfferDocid:17039516721480695359,imageDocid:8277326130154505094,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "Brahaan by Narains",
-    "price": 32500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:14792761004899693172,gpcid:2508329192756817161,headlineOfferDocid:14650931504368352153,imageDocid:2379445147369056940,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Arvindbhai Khatri Sons",
+    "price": 28995.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:11157762520479959869,gpcid:10648643484608916160,headlineOfferDocid:694609723846950471,imageDocid:10040705349682368237,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    },
    {
-    "store": "houseofsuitsofficial",
-    "price": 35500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:7569283899452257756,imageDocid:17202614745695837818,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Bhasin Brothers",
-    "price": 42995.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:5103440962893160104,imageDocid:6609062867481428782,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Myntra",
-    "price": 58000.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:16212473261886266926,gpcid:2977339804274943930,headlineOfferDocid:1312616896876118440,imageDocid:14019279797942416129,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
+    "store": "Bonsoir",
+    "price": 36995.0,
+    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:1845920356510511884,gpcid:285969614225404704,headlineOfferDocid:2240398360984369256,imageDocid:13850464056991783226,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
    }
   ],
   "tracked": true,
