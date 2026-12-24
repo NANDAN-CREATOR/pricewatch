@@ -170,17 +170,12 @@
   "category": "general",
   "gender": "men",
   "searches": 1,
-  "last_seen": "2026-12-23T10:17:34+00:00",
+  "last_seen": "2026-12-24T10:33:25+00:00",
   "stores": [
    {
     "store": "KALKI",
     "price": 17500.0,
     "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:7419154210311223330,gpcid:15459512484110784305,headlineOfferDocid:7799779802543251647,imageDocid:12190772635887154316,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "myperfectfit.in",
-    "price": 19500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:8501492174987816460,imageDocid:331728641315916426,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    },
    {
     "store": "Zoop Men",
@@ -196,16 +191,6 @@
     "store": "houseofsuitsofficial",
     "price": 35500.0,
     "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:7569283899452257756,imageDocid:17202614745695837818,pvo:3,pvt:a&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Brahaan by Narains",
-    "price": 42500.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=catalogid:16043749247951924660,gpcid:6026058162909905800,headlineOfferDocid:15953104493097818746,imageDocid:15775894042088620445,pvo:25,pvt:hg&gl=in&hl=en&udm=28"
-   },
-   {
-    "store": "Bhasin Brothers",
-    "price": 42995.0,
-    "url": "https://www.google.com/search?q=men+tuxedo&ibp=oshop&prds=headlineOfferDocid:5103440962893160104,imageDocid:603466817176076099,pvo:3,pvt:a&gl=in&hl=en&udm=28"
    }
   ],
   "tracked": true,
